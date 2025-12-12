@@ -1,0 +1,1 @@
+echo "y" ; echo "n" | npx create-next-app@latest . --ts --app --eslint --use-npm --import-alias "@/*"
